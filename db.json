@@ -1,0 +1,96 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "username": "admin",
+      "password": "admin"
+    },
+    {
+      "id": "eff8",
+      "username": "Nai",
+      "password": "123",
+      "name": "Sam"
+    },
+    {
+      "id": "120c",
+      "username": "ok",
+      "password": "123",
+      "name": "ok"
+    }
+  ],
+  "flights": [
+    {
+      "id": "1",
+      "from": "Bishkek",
+      "to": "Moscow",
+      "date": "2025-12-10",
+      "time": "09:45",
+      "price": 320,
+      "seats": 42
+    },
+    {
+      "id": "2",
+      "from": "Bishkek",
+      "to": "Dubai",
+      "date": "2025-12-11",
+      "time": "14:20",
+      "price": 410,
+      "seats": 34
+    },
+    {
+      "id": "3",
+      "from": "Osh",
+      "to": "Istanbul",
+      "date": "2025-12-12",
+      "time": "08:10",
+      "price": 380,
+      "seats": 28
+    },
+    {
+      "id": "4",
+      "from": "Bishkek",
+      "to": "Astana",
+      "date": "2025-12-15",
+      "time": "12:30",
+      "price": 150,
+      "seats": 50
+    },
+    {
+      "id": "5",
+      "from": "Bishkek",
+      "to": "Tashkent",
+      "date": "2025-12-16",
+      "time": "19:45",
+      "price": 170,
+      "seats": 45
+    },
+    {
+      "id": "6",
+      "from": "Osh",
+      "to": "Dubai",
+      "date": "2025-12-17",
+      "time": "06:50",
+      "price": 430,
+      "seats": 30
+    }
+  ],
+  "bookings": [
+    {
+      "id": "c697",
+      "flightId": "2",
+      "userId": "eff8",
+      "createdAt": "2025-12-06T04:02:22.935Z",
+      "status": "confirmed",
+      "price": 410
+    },
+    {
+      "id": "bc47",
+      "flightId": "1",
+      "userId": "120c",
+      "createdAt": "2025-12-06T05:06:51.737Z",
+      "status": "confirmed",
+      "price": 320
+    }
+  ]
+}
